@@ -1,0 +1,15 @@
+{
+  "version": "0.6.0",
+  "notes": "The first public release.\n\n**Your games, one place**\n- Epic Games and Steam libraries together, with real art for every game\n- Launch screen with a Stop button that closes the game fast\n- Install, uninstall and move Epic games to another drive, with a download queue\n- Storage overview in Settings\n\n**Friends**\n- Epic and Steam friends in one list, with what they're playing\n- Every Epic account you add, switched with the profile picker\n\n**Account**\n- Sign in with Discord or email to keep your settings and accounts in sync\n- Ctrl+K for quick search\n\n**Under the hood**\n- Updates itself from now on\n- Clearer errors, with a button to fix them where possible\n- Tighter security for sign-in and downloads",
+  "pub_date": "2026-12-19T23:12:54.350Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNUlZYm82TXpGZ2xXM0lxZVdpTURFemJ5bW1yaGM0WTI2M2pqTGpCNEdidzFEL3hvUEZSVzBJQlh3TUlqOGhTeWJIbGc3NVF0ZkhwTExncHRvSjhDVG1aNG9oR09nMmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIxOTcwCWZpbGU6TGF1bmNoZXJfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCnp5L2hFUXBYRDl0NllvQ0tCUVlURTZ3VU91eDM4L3hpUDlMcnZSenRuNUFuU3lBYUg2aEE4YkNxWHdkOVZ3Qm9TbjlxSzRybktncFpKSlQrVXNWNUNnPT0K",
+      "url": "https://raw.githubusercontent.com/mexstrap/game-launcher-releases/main/Launcher_0.6.0_x64-setup.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNUlZYm82TXpGZ2xXM0lxZVdpTURFemJ5bW1yaGM0WTI2M2pqTGpCNEdidzFEL3hvUEZSVzBJQlh3TUlqOGhTeWJIbGc3NVF0ZkhwTExncHRvSjhDVG1aNG9oR09nMmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NzIxOTcwCWZpbGU6TGF1bmNoZXJfMC42LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNi4wCnp5L2hFUXBYRDl0NllvQ0tCUVlURTZ3VU91eDM4L3hpUDlMcnZSenRuNUFuU3lBYUg2aEE4YkNxWHdkOVZ3Qm9TbjlxSzRybktncFpKSlQrVXNWNUNnPT0K",
+      "url": "https://raw.githubusercontent.com/mexstrap/game-launcher-releases/main/Launcher_0.6.0_x64-setup.exe"
+    }
+  }
+}
